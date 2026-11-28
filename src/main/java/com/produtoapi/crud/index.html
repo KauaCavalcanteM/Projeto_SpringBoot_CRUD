@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cliente Web Externo</title>
+</head>
+<body>
+    <h1> CRUD - Cliente HTML/JavaScript</h1>
+
+    <!-- Formulario de entrada de dados -->
+    <div>
+        <label for="id">ID:</label>
+        <input type="text" id = "id"> <!-- Campo de entrada para o id do produto-->
+    </div>
+
+    <div>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome"> <!-- Campo de entrada para o nome do produto-->
+    </div>
+
+    <div>
+        <label for="preco">Preço:</label>
+        <input type="text" id="preco"> <!-- Campo de entrada para o preço do produto -->
+    </div>
+
+    <div>
+        <label for="quantidade">Quantidade:</label>
+        <input type="text" id="quantidade"> <!-- Campo de entrada para a quantidade do produto -->
+    </div>
+
+    <div>
+        <label for="status">Status:</label>
+        <input type="text" id="status"> <!-- Campo de entrada para o status do produto-->
+    </div>
+
+
+    <!-- Botões para salvar,atualizar,deletar e consultar-->
+
+    <button onclick="salvar()" style="background-color: green; color: white">Salvar</button>
+    <button onclick="atualizar()" style="background-color: blue; color: white">Atualizar</button>
+    <button onclick="deletar()" style="background-color: red;color: white">Deletar</button>
+    <button onclick="carregarCampos()" style="background-color: gray;color: white">Consultar</button>
+    <button onclick="limparCampos()" style="background-color: black; color: white">Limpar Campos</button>
+
+    <h2>Lista de Produtos</h2>
+    <!-- Lista para exibir os produtos -->
+    <ul id="lista-produtos"></ul>
+    <p id="total-produtos"></p> <!-- Parágrafo para exibir o total de produtos -->
+
+    <script src="getFromForm.js"></script>
+    <script src="FunctionCRUD.js"></script>
+</body>
+</html>
